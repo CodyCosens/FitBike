@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "FitBike",
+    "slug": "fitbike",
+    "scheme": "fitbike",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#101613"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fitbike.app"
+    },
+    "plugins": ["expo-router", "expo-font"]
+  }
+}
